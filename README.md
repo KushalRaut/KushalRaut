@@ -1,33 +1,63 @@
-<h2>Hi there, I'm Kushal Raut</h2>
-<h3><span style="color:#2aa889;">Passionate Software Engineer from Nepal</span></h3>
+Hi there, I'm Kushal Raut 👋
+
+Full Stack Software Engineer | Next.js, Node.js, and Cloud Architecture
+
+I am a results-oriented Full Stack Engineer with 3+ years of experience specializing in building, deploying, and scaling robust web applications from database design to high-performance UIs. I focus on technical ownership, clean code, and delivering business value across the full software development lifecycle.
+
+🔭 I currently architect and deliver high-scale features as a Senior Software Developer at Kotuko.
+
+💼 Check out my portfolio and projects on My Website.
+
+🤝 I'm interested in collaborating on ambitious projects that require end-to-end system design and modern architecture.
+
+💬 Ask me about: Next.js, Node.js APIs, SQL/NoSQL Databases, and CI/CD Pipelines.
+
+📫 Reach out to me at kushalraut5@gmail.com or connect on LinkedIn.
+
+💻 Tech Stack & Expertise
+
+I leverage a broad set of tools to deliver scalable, full-stack solutions.
+
+Frontend & UI
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,angular" />
+</p>
 
 
-- 🔭 Currently working as a Software Developer at [Kotuko](https://www.kotuko.it/en/)
-- 👨‍💻 Check out [My Website](https://rautkushal.com.np/) to learn more about me
-- 💬 Ask me about **ReactJS, NodeJS, HTML5, CSS3, JavaScript, Web Development**
-- 📫 Reach out to me at **kushalraut5@gmail.com**
+Backend & APIs
 
- <!-- <h3 align="left">Languages and Tools:</h3>
-<p> 
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,java,react,nodejs,express,postgres,mongodb,tailwind,docker" />
-</p> !-->
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,graphql" />
+</p>
 
-#### Top Technologies
+Databases & Persistence
 
-<!-- TODO: Make technologies links takes you to repositories -->
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+</p>
 
-[![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#) [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#)
 
-<div>
-<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=KushalRaut&show_icons=true&locale=en&theme=gotham" alt="KushalRaut" /></p> -->
+DevOps & Cloud
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=KushalRaut&theme=gotham" alt="KushalRaut" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions,vercel" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-</div>
+
+📈 GitHub Stats
+
+<!-- Replace KushalRaut with your actual GitHub username if different -->
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=KushalRaut&theme=gotham" alt="KushalRaut GitHub Streak" /></p>
 
 <p align="left">
-  <img
-    src="https://komarev.com/ghpvc/?username=KushalRaut"
-    alt="KushalRaut"
-  />
+<img
+src="https://komarev.com/ghpvc/?username=KushalRaut"
+alt="KushalRaut Profile Views"
+/>
 </p>
