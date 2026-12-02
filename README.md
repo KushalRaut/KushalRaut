@@ -1,59 +1,24 @@
 # Kushal Raut
 
-I’m a full-stack software engineer working with React, TypeScript, and Node.js. My frontend work includes a 3D annotation tool and contributions to open-source application interfaces.
+I’m a frontend engineer in Sydney. I work with React and TypeScript on interfaces for editing, drawing, and working with 3D data. I also build the Node.js services behind them.
 
-## Selected frontend work
+[Portfolio](https://www.kushalraut.com.au/) · [LinkedIn](https://www.linkedin.com/in/kushalraut/) · [Email](mailto:kushalraut5@gmail.com)
 
-- **[3D point-cloud annotator](https://github.com/KushalRaut/pointcloud-fe)** — A React and TypeScript interface for adding, editing, and deleting annotations at points in a Potree scene. The editor opens as a dialog on desktop and a drawer on mobile.
-- **[Amplication · Select field readability](https://github.com/amplication/amplication/pull/4227)** — I fixed hard-to-read search text in a select field. The merged PR includes before-and-after screenshots of the same interaction.
-- **[ToolJet · Workspace dark mode](https://github.com/ToolJet/ToolJet/pull/4440)** — I contributed a merged styling fix for the workspace in dark mode.
+## Open-source contributions
 
-[Portfolio](https://www.kushalraut.com.au/) · [Email](mailto:kushalraut5@gmail.com)
+| Project | What I worked on |
+| --- | --- |
+| [Amplication](https://github.com/amplication/amplication/pull/4227) | Fixed hard-to-read search text in a select field. The merged PR shows the same field before and after the change. |
+| [ToolJet](https://github.com/ToolJet/ToolJet/pull/4440) | The merged fix updated the workspace avatar’s hover background in dark mode and adjusted the adjacent arrow’s styling. |
+| [OpsDraw](https://github.com/eran132/opsdraw/pull/17) | The proposed change adds a choice between panning and zooming with the wheel in a diagram editor. A browser test checks the canvas movement, pinch gesture handling, and the saved preference after reload. |
+| [Keyframe-it](https://github.com/kendall8388/Keyframe-it/pull/5) | My PR gives six icon buttons in a pixel editor accessible names. I verified that selecting each button by name activates the corresponding drawing tool. |
 
-💻 Tech Stack & Expertise
+## Selected projects
 
-I leverage a broad set of tools to deliver scalable, full-stack solutions.
+**[3D point-cloud annotator](https://github.com/KushalRaut/pointcloud-fe)** · React, TypeScript, Potree
 
-Frontend & UI
+Place a note at a coordinate in a 3D scene, then edit or delete it. The annotation form opens in a dialog on desktop and a drawer on mobile. [Viewer implementation](https://github.com/KushalRaut/pointcloud-fe/blob/main/src/components/PotreeViewer.tsx)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,angular" />
-</p>
+**[E-commerce web app](https://github.com/KushalRaut/E-Commerce-Web-App)** · React, Node.js, MongoDB
 
-
-Backend & APIs
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,graphql" />
-</p>
-
-Databases & Persistence
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-</p>
-
-
-DevOps & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions,vercel" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-
-📈 GitHub Stats
-
-<!-- Replace KushalRaut with your actual GitHub username if different -->
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=KushalRaut&theme=gotham" alt="KushalRaut GitHub Streak" /></p>
-
-<p align="left">
-<img
-src="https://komarev.com/ghpvc/?username=KushalRaut"
-alt="KushalRaut Profile Views"
-/>
-</p>
+A storefront with cart, shipping, and payment steps, plus an admin interface for managing products, reviews, and orders. [Checkout components](https://github.com/KushalRaut/E-Commerce-Web-App/tree/main/frontend/src/components/cart)
