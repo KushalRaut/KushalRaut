@@ -1,18 +1,14 @@
-Hi there, I'm Kushal Raut 👋
+# Kushal Raut
 
-Full Stack Software Engineer | Next.js, Node.js, and Cloud Architecture
+I’m a full-stack software engineer working with React, TypeScript, and Node.js. My frontend work includes a 3D annotation tool and contributions to open-source application interfaces.
 
-I am a results-oriented Full Stack Engineer with 3+ years of experience specializing in building, deploying, and scaling robust web applications from database design to high-performance UIs. I focus on technical ownership, clean code, and delivering business value across the full software development lifecycle.
+## Selected frontend work
 
-🔭 I currently architect and deliver high-scale features as a Senior Software Developer at Kotuko.
+- **[3D point-cloud annotator](https://github.com/KushalRaut/pointcloud-fe)** — A React and TypeScript interface for adding, editing, and deleting annotations at points in a Potree scene. The editor opens as a dialog on desktop and a drawer on mobile.
+- **[Amplication · Select field readability](https://github.com/amplication/amplication/pull/4227)** — I fixed hard-to-read search text in a select field. The merged PR includes before-and-after screenshots of the same interaction.
+- **[ToolJet · Workspace dark mode](https://github.com/ToolJet/ToolJet/pull/4440)** — I contributed a merged styling fix for the workspace in dark mode.
 
-💼 Check out my portfolio and projects on My Website.
-
-🤝 I'm interested in collaborating on ambitious projects that require end-to-end system design and modern architecture.
-
-💬 Ask me about: Next.js, Node.js APIs, SQL/NoSQL Databases, and CI/CD Pipelines.
-
-📫 Reach out to me at kushalraut5@gmail.com or connect on LinkedIn.
+[Portfolio](https://www.kushalraut.com.au/) · [Email](mailto:kushalraut5@gmail.com)
 
 💻 Tech Stack & Expertise
 
