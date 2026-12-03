@@ -28,7 +28,7 @@ Outside work, I like learning a technology by making something with it. That’s
 | Backend & APIs | ![Node.js, Express, GraphQL](https://go-skill-icons.vercel.app/api/icons?i=nodejs,expressjs,graphql) |
 | Databases & persistence | ![PostgreSQL, MySQL, MongoDB, Redis, Prisma](https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,mongodb,redis,prisma) |
 | DevOps & cloud | ![AWS, Docker, Linux, GitHub Actions, Vercel, Nginx, Git](https://go-skill-icons.vercel.app/api/icons?i=aws,docker,linux,githubactions,vercel,nginx,git) |
-| AI tools | ![ChatGPT, Codex](https://go-skill-icons.vercel.app/api/icons?i=chatgpt,codex) |
+| Agentic AI | ![Codex, Model Context Protocol, ChatGPT](https://go-skill-icons.vercel.app/api/icons?i=codex,mcp,chatgpt)<br>Agent harnesses, tool calling with MCP, and ReAct loops that use each tool result to decide the next step. |
 
 ## GitHub stats
 
